@@ -1,4 +1,4 @@
-![Capa](images/capa.png)
+![Capa](imagens/capa.png)
 
 # NovaPay · Infra & Ops Assessment com um time de agentes de IA
 
@@ -6,7 +6,7 @@
 
 > Conduzi o assessment de infraestrutura de uma fintech (fictícia) usando um time de agentes de IA no Claude Code: mapeamento somente leitura da AWS, runbook de resposta a incidentes e relatório de achados para a gestão, sempre com aprovação humana em cada passo.
 
-![Arquitetura](images/arquitetura.png)
+![Arquitetura](imagens/arquitetura.png)
 
 ## Contexto
 
@@ -75,3 +75,5 @@ Executar as fichas do runbook com as aprovações definidas na política (servid
 ---
 
 Construído na prática durante o AI Agents Bootcamp (The Cloud Bootcamp).
+
+**Francisco Corrêa (Xyko)** · [LinkedIn](https://www.linkedin.com/in/francisco-corr%C3%AAa) · [Medium](https://medium.com/@xyko) · [GitHub](https://github.com/xykodevops)
