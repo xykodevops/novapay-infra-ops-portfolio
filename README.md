@@ -49,6 +49,18 @@ Eu defini o escopo, revisei cada plano antes do "go", corrigi o que os agentes e
 | [`ops/RUNBOOK.md`](ops/RUNBOOK.md) | Uma ficha por achado: Sintoma, Confirmar, Correção segura (cada passo com como desfazer), Conferir e Chamar (aprovador conforme a política) |
 | [`ops/FINDINGS.md`](ops/FINDINGS.md) | Uma página para a gestora: achados em ordem de risco, em linguagem simples, com impacto em dinheiro e clientes |
 
+## Evidências
+
+Prints do trabalho real, com número de conta, IDs de recursos, endereço da plataforma e caminho do workspace removidos.
+
+| O que mostra | Print |
+|---|---|
+| O plano do agente e a minha aprovação, antes de qualquer ação | ![Plano do agente e o go](imagens/01-plan-and-go.png) |
+| Os agentes em `.claude/agents/` no repositório de trabalho | ![Agentes no repositório](imagens/02-agents-and-claude-md.png) |
+| Os comandos somente leitura no servidor legado pelo SSM (disco em 93%) | ![Comandos SSM](imagens/03-ssm-commands.png) |
+| Um cartão do runbook: repasses em dobro, com como desfazer cada passo e quem aprova | ![Cartão do runbook](imagens/05-runbook-card.png) |
+| Os achados ao lado da página de status da plataforma | ![Achados e status](imagens/06-findings-and-status.png) |
+
 ## Como trabalhei
 
 - **Somente leitura até o OK humano.** Cada pedido começava com "planeje primeiro e espere o meu OK". O inventário rodou em *plan mode*, que trava o agente até a aprovação do plano.
